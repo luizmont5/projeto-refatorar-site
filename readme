@@ -1,0 +1,43 @@
+# Refatoração do Código HTML – Banca Central
+
+## Introdução
+
+Este trabalho consiste na análise e refatoração de um código HTML fornecido como base para a atividade. O objetivo foi identificar problemas estruturais, de organização e de boas práticas no desenvolvimento front end, propondo melhorias que aproximem o código de um padrão profissional utilizado em projetos web.
+
+Durante a refatoração foram consideradas práticas recomendadas como uso de HTML semântico, separação entre estrutura e estilo, melhoria da legibilidade do código e organização geral da página. A proposta da atividade não foi alterar o propósito da página, mas sim melhorar sua qualidade técnica.
+
+## Problemas identificados no código original
+
+Ao analisar o código fornecido foi possível identificar alguns pontos que não seguem boas práticas de desenvolvimento web.
+
+O primeiro ponto observado foi o uso excessivo de divs para estruturar a página. Embora funcionais, essas tags não possuem significado semântico e podem dificultar a interpretação da estrutura da página por navegadores, mecanismos de busca e ferramentas de acessibilidade.
+
+Outro problema encontrado foi a presença de CSS diretamente dentro do arquivo HTML através da tag style. Essa prática mistura responsabilidades diferentes dentro do mesmo arquivo, o que pode dificultar a manutenção do código em projetos maiores.
+
+Também foi identificado que a imagem utilizada na página não possuía atributo alt. Esse atributo é importante para acessibilidade, pois permite que leitores de tela descrevam o conteúdo da imagem para usuários com deficiência visual.
+
+O menu de navegação também estava estruturado apenas com links separados por barras verticais. Embora funcional, essa não é a forma mais adequada de representar menus de navegação em HTML.
+
+Além disso, o código não possuía a meta tag viewport, que é importante para garantir que a página seja exibida corretamente em dispositivos móveis.
+
+Por fim, foi possível observar que a organização e a estrutura do código poderiam ser melhoradas para aumentar sua legibilidade e facilitar futuras manutenções.
+
+## Modificações realizadas
+
+A primeira alteração realizada foi a substituição de algumas divs por elementos semânticos do HTML5. O cabeçalho da página passou a utilizar a tag header, o conteúdo principal passou a utilizar a tag main e o rodapé foi alterado para a tag footer. O menu de navegação foi colocado dentro de uma tag nav, indicando claramente sua função na estrutura da página.
+
+Outra modificação importante foi a separação do CSS em um arquivo externo chamado style.css. Dessa forma o HTML ficou responsável apenas pela estrutura da página enquanto o CSS passou a cuidar da parte visual.
+
+Também foi realizada a reorganização do menu de navegação utilizando uma lista não ordenada. Essa abordagem é considerada uma boa prática para menus, pois melhora a semântica do código e facilita a estilização com CSS.
+
+A imagem da página recebeu um atributo alt descrevendo seu conteúdo. Essa alteração melhora a acessibilidade e segue recomendações de desenvolvimento web moderno.
+
+Foi adicionada também a meta tag viewport dentro do head do documento. Essa tag permite que a página se adapte melhor a diferentes tamanhos de tela, contribuindo para a responsividade.
+
+Além dessas mudanças estruturais, o código foi reorganizado com melhor indentação e padronização de nomes de classes, tornando a leitura e compreensão mais simples.
+
+## Conclusão
+
+Após a refatoração, o código passou a apresentar uma estrutura mais organizada e alinhada com boas práticas de desenvolvimento front end. A utilização de HTML semântico, a separação entre HTML e CSS e as melhorias de acessibilidade tornam o projeto mais próximo de um ambiente profissional de desenvolvimento web.
+
+Essas mudanças não alteram o objetivo original da página, mas melhoram significativamente sua qualidade técnica, manutenção e clareza estrutural.
